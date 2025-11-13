@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/my-app-react/static/css/main.97cf0d8a.css",
+    "main.js": "/my-app-react/static/js/main.875ef1ee.js",
+    "static/js/453.603ca49b.chunk.js": "/my-app-react/static/js/453.603ca49b.chunk.js",
+    "static/media/cat2.jpg": "/my-app-react/static/media/cat2.37d14ad9c16d7f34af41.jpg",
+    "static/media/catt.jpg": "/my-app-react/static/media/catt.ef2f182ff35e416c02e7.jpg",
+    "static/media/k4.jpg": "/my-app-react/static/media/k4.25fb9de59026247d09e5.jpg",
+    "static/media/k3.jpg": "/my-app-react/static/media/k3.6dc8d8bc56442d520eb4.jpg",
+    "static/media/k6.jpg": "/my-app-react/static/media/k6.6c9398f98895a75e0de7.jpg",
+    "static/media/k2.jpg": "/my-app-react/static/media/k2.4bf33f3696ee49c0855d.jpg",
+    "static/media/k5.jpg": "/my-app-react/static/media/k5.8a705a09714d6671b6a8.jpg",
+    "static/media/k1.jpg": "/my-app-react/static/media/k1.e516129b5fe0069e256c.jpg",
+    "index.html": "/my-app-react/index.html",
+    "main.97cf0d8a.css.map": "/my-app-react/static/css/main.97cf0d8a.css.map",
+    "main.875ef1ee.js.map": "/my-app-react/static/js/main.875ef1ee.js.map",
+    "453.603ca49b.chunk.js.map": "/my-app-react/static/js/453.603ca49b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.97cf0d8a.css",
+    "static/js/main.875ef1ee.js"
+  ]
+}
