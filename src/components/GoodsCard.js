@@ -1,0 +1,13 @@
+import React from "react";
+
+function GoodsCard({ photo, name, price }) {
+  return (
+    <div className="goods-card">
+      <img src={photo} alt={name} style={{ width: "200px", height: "auto" }} />
+      <h3>{name}</h3>
+      <p>Ціна: {price} грн</p>
+    </div>
+  );
+}
+
+export default GoodsCard;
